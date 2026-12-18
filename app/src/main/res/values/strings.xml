@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceMirror</string>
+    <string name="app_subtitle">Speak once. Hear it back in a native English voice — offline.</string>
+    <string name="section_recognized">Script</string>
+    <string name="section_voice_type">Speaker</string>
+    <string name="section_output">Playback</string>
+    <string name="status_ready">Live</string>
+    <string name="status_loading">Loading</string>
+    <string name="status_recording">Capturing</string>
+    <string name="status_recognized">Captured</string>
+    <string name="status_listening">Capturing…</string>
+    <string name="tap_to_speak">Tap to capture</string>
+    <string name="tap_to_stop">Capturing — tap to lock it in</string>
+    <string name="preparing_offline">Warming the offline engines…</string>
+    <string name="hint_ready">English only. Your words become editable script.</string>
+    <string name="hint_listening">Keep talking. Tap again when finished.</string>
+    <string name="hint_edit">Edit the script, then mirror it back.</string>
+    <string name="transcript_hint">Your script appears here…</string>
+    <string name="clear">Reset</string>
+    <string name="play_native_voice">Mirror voice</string>
+    <string name="stop_playback">Stop</string>
+    <string name="output_placeholder">Choose a speaker, then mirror your script.</string>
+    <string name="voice_child">Child</string>
+    <string name="voice_teen">Teen</string>
+    <string name="voice_male">Male</string>
+    <string name="voice_female">Female</string>
+    <string name="voice_elderly">Elderly</string>
+    <string name="permission_required">Microphone access is required to capture speech.</string>
+    <string name="speech_unavailable">Listening engine is not ready yet.</string>
+    <string name="speech_model_error">Could not load the offline speech model.</string>
+    <string name="tts_unavailable">Voice engine is not ready yet.</string>
+    <string name="tts_init_error">Could not load the bundled native voices.</string>
+    <string name="empty_text">Add or capture some words first.</string>
+    <string name="recognition_error">Capture failed. Tap and try again.</string>
+    <string name="no_match">No speech heard. Tap and try again.</string>
+</resources>

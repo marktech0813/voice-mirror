@@ -1,0 +1,54 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Keep vendored sherpa AAR
+!app/libs/*.aar
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio / IDE
+.idea/
+*.iml
+*.iws
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+.navigation/
+
+# Kotlin / Java
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Logs & local test dumps
+*.log
+*.wav
+emulator-*.png
+test-*.png
+*-test-results.json
+function-test-results.json
+
+# Secrets / env
+.env
+.env.*
+*.keystore
+*.jks
+google-services.json
+
+.cursor/
+*.apk
